@@ -122,6 +122,44 @@ export const locations = [
       "Sparky and I on a walk exploring the beautiful scenery of New Zealand!",
     bucket: "club",
   },
+  {
+    name: "Italian Bingo in Lecce",
+    lat: 40.35,
+    lng: 18.167,
+    submittedBy: "Jacquelyn Bryant",
+    thumbnail:
+      "https://asuchangingfutures.org/wp-content/uploads/2026/12/italian-bingo.jpg",
+    thumbnailAlt: "Flat Sparky playing Italian bingo in Lecce, Italy",
+    url: "https://asuchangingfutures.org/wp-content/uploads/2026/12/italian-bingo.jpg",
+    moreinfo: "Playing Italian bingo",
+    bucket: "club",
+  },
+  {
+    name: "Winter Study Abroad in Italy",
+    lat: 40.349159,
+    lng: 18.172073,
+    submittedBy: "Sophia Trang",
+    thumbnail:
+      "https://asuchangingfutures.org/wp-content/uploads/2026/12/abroad-italy.jpg",
+    thumbnailAlt: "Flat Sparky on a winter study abroad trip in Italy",
+    url: "https://asuchangingfutures.org/wp-content/uploads/2026/12/abroad-italy.jpg",
+    moreinfo:
+      "Experiencing winter study abroad in Italy. Seeing what Italians do during Christmas and exploring the heel of Italy.",
+    bucket: "club",
+  },
+  {
+    name: "Kapaʻa, Kauaʻi",
+    lat: 22.07473,
+    lng: -159.31916,
+    submittedBy: "Laura Lewis",
+    thumbnail:
+      "https://asuchangingfutures.org/wp-content/uploads/2026/12/kapaa-hawaii.jpg",
+    thumbnailAlt: "Flat Sparky visiting Kapaʻa on Kauaʻi, Hawaii",
+    url: "https://asuchangingfutures.org/wp-content/uploads/2026/12/kapaa-hawaii.jpg",
+    moreinfo:
+      "Sparky and I were biking, hiking, swimming, sunning, and reading. Professor Hubster joined us for some of those things between grading final exams.",
+    bucket: "club",
+  },
 ];
 
 export const typeColorMap = {
